@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey, I’m Rodean 👋
 
-<!--
-**rodean1/rodean1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a full-stack software engineer focused on building practical, scalable web applications with clean architecture and strong developer experience.
 
-Here are some ideas to get you started:
+I work primarily with:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Frontend:** React, Next.js, TypeScript
+- **Backend:** Python, Django, Django REST Framework
+- **Databases:** PostgreSQL, Redis
+- **APIs:** REST, GraphQL
+- **Tools & DevOps:** Docker, CI/CD, GitHub Actions, deployment workflows
+
+I enjoy turning ideas into useful products, improving messy systems, and building tools that save time, reduce friction, and create real business value.
+
+## What I’m interested in
+
+- SaaS products
+- Developer tools
+- Automation
+- AI-assisted workflows
+
+## Current focus
+
+I’m currently focused on scalable full-stack development, and building polished products from idea to launch.
+
+Thanks for stopping by.
